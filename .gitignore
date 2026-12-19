@@ -1,0 +1,12 @@
+# Data, logs, outputs and references are not versioned
+/data/
+/logs/
+/paper/
+/ref/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# demo output
+demo/output/

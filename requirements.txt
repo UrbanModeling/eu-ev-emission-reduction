@@ -1,0 +1,10 @@
+pandas
+numpy
+geopandas
+xarray
+netCDF4
+pyfixest
+openpyxl
+matplotlib
+scipy
+zipfile-deflate64  # only for pipeline/process_uk_mot.py
