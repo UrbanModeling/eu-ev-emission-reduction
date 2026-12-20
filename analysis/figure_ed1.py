@@ -92,8 +92,8 @@ for s in ["top", "right", "left"]:
 ax.tick_params(axis="x", length=0)
 note(X[1], 32, "Use phase: grid intensity (Ember),\nnew car emissions (Eurostat)\nVehicle cycle: production, battery,\nend of life; by country and year")
 
-# ------------------------------------------------------------------ 3 MUSE database
-head(X[2], 36, "MUSE database", AQUA)
+# ------------------------------------------------------------------ 3 LEVES database
+head(X[2], 36, "LEVES database", AQUA)
 europe(axmm(X[2], 34, 36, 46), "kg_per_cap", SEQ_A, LogNorm(2, 300))
 note(X[2], 32, "Savings = EVs × mileage × Δ\nTotal, per EV and per resident\nEvery analysis unit")
 

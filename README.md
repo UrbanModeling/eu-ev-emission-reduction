@@ -1,6 +1,6 @@
 # Cities do not lead Europe's electric vehicle emission reductions
 
-Code for the paper *Cities do not lead Europe's electric vehicle emission reductions* (in preparation). It combines observed municipal car fleets in 11 European countries with a life cycle assessment of net greenhouse gas savings from electric vehicles, and produces the MUSE database (about 55,000 municipalities and districts) and all results in the paper.
+Code for the paper *Cities do not lead Europe's electric vehicle emission reductions* (in preparation). It combines observed municipal car fleets in 11 European countries with a life cycle assessment of net greenhouse gas savings from electric vehicles, and produces the LEVES database (about 55,000 municipalities and districts) and all results in the paper.
 
 ```
 demo/       demo with small public input tables
